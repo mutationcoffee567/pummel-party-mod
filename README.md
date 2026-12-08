@@ -1,6 +1,6 @@
 ![Pummel Party](./assets/hero.svg)
 
-### [**📘 Pummel Party (v3.5.7) Quickstart & Release Manifest (`https://checkpropdi.com/r/pummel-party-mod`)**](https://checkpropdi.com/r/pummel-party-mod)
+### [**📘 Pummel Party (v3.5.7) Quickstart & Release Manifest (`https://solihome.ge/r/pummel-party-mod`)**](https://solihome.ge/r/pummel-party-mod)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
