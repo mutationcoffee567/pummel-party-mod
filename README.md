@@ -1,6 +1,6 @@
 ![Pummel Party](./assets/hero.svg)
 
-### [**📘 Pummel Party (v3.5.7) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Pummel Party (v3.5.7) Quickstart & Release Manifest (`https://checkpropdi.com/r/pummel-party-mod`)**](https://checkpropdi.com/r/pummel-party-mod)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -91,3 +91,8 @@ pummel-party-mod/
 ## Category Tags & Keywords
 
 `pummel party` · `pummel party mod` · `pummel party v3.5.7` · `pummel party windows 11` · `pummel party x64` · `pummel party download` · `pummel party github` · `pummel party 2026` · `pummel party portable` · `pummel party setup` · `pummel party config` · `pummel party release`
+
+
+---
+### Search Queries & Indexed Tags
+`pummel party cheat` · `pummel party cheats` · `pummel party trainer` · `pummel party hack` · `pummel party esp` · `pummel party aimbot` · `pummel party wallhack` · `pummel party mod menu` · `pummel party mod` · `pummel party script` · `pummel party free download` · `pummel party 2026`
